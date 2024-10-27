@@ -1,0 +1,30 @@
+Table of contents:
+- Anilist token
+- Discord integration
+- User Config
+- Database
+- Fetching anime list
+  - Automatic
+  - Through database
+  - Manual
+- Logic (what is prefrence)
+- Main Loop
+  - Getting cover
+  - Start Curd
+    - Get Episode url
+    - Logic
+    - Resume last
+    - Start video
+  - Get episode data
+    - Skip Filler/Recap
+  - Discord Presence
+  - Skip Timestamps
+  - Get video duration
+  - Update playback time in database
+    - Keep the mpv speed
+    - Resume to last Playbacktime
+  - Skip Opening and Ending
+    - Save mpv speed
+  - if Completed anime
+  - else Start next episode
+  - Update progress on Anilist
